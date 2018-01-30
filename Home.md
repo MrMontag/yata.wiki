@@ -5,7 +5,7 @@ Yata is a general purpose log viewer and file monitor with a nice pretty GUI.  "
   * Searching and highlighting by regular expression
   * Viewing real-time changes to a file, with or without highlighting
 
-Currently targeted platforms are Linux and Windows.
+Yata is based on [Qt](https://www.qt.io/) 5.10.0 (or greater) and [yaml-cpp](https://github.com/jbeder/yaml-cpp) 0.5.x. Currently targeted platforms are Linux and Windows.
 
 ### 2018-01-30: Yata development restarted
 
